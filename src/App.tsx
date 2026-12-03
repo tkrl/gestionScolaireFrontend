@@ -18,6 +18,7 @@ import GoogleCallback from "@/pages/Auth/GoogleCallback"
 import Erreur404 from "@/pages/Erreur404"
 
 import "./App.css"
+import CodeOtp from "./pages/User/CodeOtp";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -49,7 +50,8 @@ function RequireAuth({ children }: { children: ReactNode }) {
 function AppRoutes() {
   return (
     <Routes>
-      <Route path="/" element={<Index />} />
+      {/* <Route path="/" element={<Index />} /> */}
+      <Route path="/" element={<CodeOtp />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route
